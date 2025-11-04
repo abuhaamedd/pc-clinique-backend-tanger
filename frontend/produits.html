@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gestion des Produits</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>🛍️ Produits</h1>
+
+  <form id="produit-form">
+    <input type="text" name="nom" placeholder="Nom du produit" required />
+    <input type="text" name="marque" placeholder="Marque" required />
+    <input type="text" name="categorie" placeholder="Catégorie" required />
+    <input type="number" name="prix" placeholder="Prix" required />
+    <textarea name="description" placeholder="Description"></textarea>
+    <label>
+      <input type="checkbox" name="enStock" /> En stock
+    </label>
+    <button type="submit">Ajouter</button>
+  </form>
+<input type="text" id="search-input" placeholder="🔍 Rechercher un produit par nom" />
+<select id="categorie-filter">
+  <option value="">Toutes les catégories</option>
+  <option value="PC">PC</option>
+  <option value="Smartphone">Smartphone</option>
+  <option value="Accessoire">Accessoire</option>
+</select>
+  <table>
+    <thead>
+      <tr>
+        <th>Nom</th>
+        <th>Marque</th>
+        <th>Catégorie</th>
+        <th>Prix</th>
+        <th>Stock</th>
+        <th>Description</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody id="produit-list"></tbody>
+  </table>
+
+  <script src="script.js"></script>
+</body>
+</html>

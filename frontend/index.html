@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gestion des Clients</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>📋 Liste des Clients</h1>
+  <form id="client-form">
+    <input type="text" placeholder="Nom" name="nom" required />
+    <input type="text" placeholder="Prénom" name="prenom" required />
+    <input type="email" placeholder="Email" name="email" required />
+    <input type="text" placeholder="Téléphone" name="telephone" required />
+    <input type="text" placeholder="Adresse" name="adresse" required />
+    <button type="submit">Ajouter</button>
+  </form>
+
+ <table>
+  <thead>
+    <tr>
+      <th>Nom</th>
+      <th>Prénom</th>
+      <th>Email</th>
+      <th>Téléphone</th>
+      <th>Adresse</th>
+      <th>Actions</th>
+    </tr>
+  </thead>
+  <tbody id="client-list"></tbody>
+</table>
+
+  <script src="script.js"></script>
+</body>
+<div id="message" style="display:none; padding: 1rem; margin-bottom: 1rem; border-radius: 5px;"></div>
+</html>
